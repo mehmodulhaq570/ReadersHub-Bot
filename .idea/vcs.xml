@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Course Website/my-courses-website" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/NanoML" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/datalyzer" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/modelsanity-lite" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/p2w_convertor" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spotistream/SpotiStream" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spotistream/Spotistream-react-app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spotistream/spoti_stream_api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/stream/stremio-web" vcs="Git" />
+  </component>
+</project>
